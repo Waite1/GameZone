@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GameZone</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header__wrapper">
+
+            <div class="logo">
+                🎮 GameZone
+            </div>
+
+            <nav class="nav">
+
+                <a href="#hero">
+                    Главная
+                </a>
+
+                <a href="#games">
+                    Игры
+                </a>
+
+                <a href="#contact">
+                    Контакты
+                </a>
+
+            </nav>
+
+            <div class="header__buttons">
+                <button id="themeToggle" class="theme-btn">
+                    🌙
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="hero">
+            <div class="container hero__content">
+
+                <div class="hero__left">
+                    <h1>
+                        GameZone
+                    </h1>
+
+                    <p>
+                        Лучшие видеоигры, рейтинги и обзоры
+                    </p>
+
+                    <a href="#games" class="hero-btn">
+                        Смотреть каталог
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="games" id="games">
+
+            <div class="container">
+
+                <div class="section-top">
+                    <h2>Каталог игр</h2>
+                </div>
+
+                <div class="cards" id="cardsContainer">
+
+                    
+                    <div class="card">
+
+                        <img src="img/gta5.jpg" alt="GTA V">
+
+                        <div class="card__content">
+
+                            <div class="card__top">
+                                <h3>GTA V</h3>
+                                <span>⭐ 9.8</span>
+                            </div>
+
+                            <p>
+                                Легендарный экшен с огромным открытым миром.
+                            </p>
+
+                            <div class="card__hidden">
+                                <p>
+                                    GTA V — культовая игра от Rockstar Games.
+                                    Игроку доступен огромный открытый мир,
+                                    сюжетная кампания и онлайн режим GTA Online.
+                                </p>
+                            </div>
+
+                            <button class="more-btn">
+                                Подробнее
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    
+                    <div class="card">
+
+                        <img src="img/cyberpunk.jpg" alt="Cyberpunk 2077">
+
+                        <div class="card__content">
+
+                            <div class="card__top">
+                                <h3>Cyberpunk 2077</h3>
+                                <span>⭐ 9.5</span>
+                            </div>
+
+                            <p>
+                                Футуристическая RPG в мире Найт-Сити.
+                            </p>
+
+                            <div class="card__hidden">
+                                <p>
+                                    Cyberpunk 2077 — RPG от CD Projekt RED
+                                    с открытым миром, прокачкой персонажа
+                                    и киберпанк атмосферой будущего.
+                                </p>
+                            </div>
+
+                            <button class="more-btn">
+                                Подробнее
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    
+                    <div class="card">
+
+                        <img src="img/witcher.jpg" alt="The Witcher 3">
+
+                        <div class="card__content">
+
+                            <div class="card__top">
+                                <h3>The Witcher 3</h3>
+                                <span>⭐ 9.7</span>
+                            </div>
+
+                            <p>
+                                История ведьмака Геральта в огромном мире.
+                            </p>
+
+                            <div class="card__hidden">
+                                <p>
+                                    The Witcher 3 — знаменитая RPG
+                                    с огромным количеством квестов,
+                                    монстров и интересных персонажей.
+                                </p>
+                            </div>
+
+                            <button class="more-btn">
+                                Подробнее
+                            </button>
+
+                        </div>
+
+                    </div>
+                    
+
+                </div>
+
+                <div class="show-more">
+                    <button id="showMoreBtn">
+                        Показать ещё
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="contact" id="contact">
+
+            <div class="container">
+
+                <h2>
+                    Обратная связь
+                </h2>
+
+                <form id="contactForm" class="contact-form">
+
+                    <input type="text" id="name" placeholder="Ваше имя" required>
+
+                    <input type="email" id="email" placeholder="Ваш Email" required>
+
+                    <textarea id="message" placeholder="Сообщение" required></textarea>
+
+                    <button type="submit">
+                        Отправить
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container footer__content">
+
+            <div>
+                <h3>🎮 GameZone</h3>
+
+                <p>
+                    Лучший сайт о видеоиграх
+                </p>
+            </div>
+
+            <div>
+                <p>
+                    📞 +7 (999) 999-99-99
+                </p>
+
+                <p>
+                    ✉ gamezone@gmail.com
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
